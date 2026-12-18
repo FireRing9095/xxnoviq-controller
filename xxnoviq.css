@@ -1,0 +1,31 @@
+
+/* XXNOVIQ NEON GREEN SKIN */
+
+.controller.custom {
+    filter: drop-shadow(0 0 8px #39ff14);
+}
+
+.custom .button {
+    filter: hue-rotate(85deg) saturate(2);
+}
+
+.custom .button.pressed {
+    filter: brightness(1.8);
+}
+
+.custom .stick {
+    filter: hue-rotate(85deg) saturate(2);
+}
+
+.custom .stick.pressed {
+    filter: brightness(1.8);
+}
+
+.custom .face {
+    filter: hue-rotate(85deg) saturate(2);
+}
+
+.custom .bumper.pressed,
+.custom .trigger.pressed {
+    filter: brightness(1.8);
+}
